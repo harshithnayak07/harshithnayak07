@@ -5,9 +5,9 @@
   <img src="https://komarev.com/ghpvc/?username=harshithnayak07&label=Profile%20views&color=0e75b6&style=flat" alt="harshithnayak07" />
 </p>
 
-🌱 I’m currently learning **AI Application Development**<br><br>
+🌱 I’m currently learning **Agentic AI Systems**<br><br>
 
-📑 Check out my resume here - [**My Resume**](https://drive.google.com/file/d/1ahb_Cexvs5SQ_aue2NdG57TRQ_i3Dmn2/view?usp=drive_link)<br><br>
+📑 Check out my resume here - [**My Resume**](https://drive.google.com/file/d/1OUr72h20TV0LDwGeCG0oDw0WSOK78hOi/view?usp=sharing)<br><br>
 
 👨‍🎓 Check out my resume here - [**My Portfolio**](https://harshithnayak07.github.io/Portfolio/)<br><br>
 
